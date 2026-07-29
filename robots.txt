@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mapo-club-note.go-hapjeong-club.xyz/sitemap.xml
